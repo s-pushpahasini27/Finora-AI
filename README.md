@@ -478,31 +478,3 @@ The project can be further expanded with:
 🌐 **Live Application**
 https://finora-ai-tan.vercel.app/
 
-💻 **GitHub Repository**
-https://github.com/sheema-sulthana/Finora-AI
-
-👩‍💻 **Developer GitHub**
-https://github.com/sheema-sulthana
-
----
-
-# 👩‍💻 Author
-
-** Shaik Sheema Sulthana**
-
-BTech – Artificial Intelligence
-
-GitHub:
-https://github.com/sheema-sulthana
-
----
-
-# 📜 License
-
-This project is developed for educational, learning, and software development purposes.
-
-Feel free to explore the project and use it as a reference for learning and development.
-
----
-
-⭐ If you like this project, don't forget to **star the repository**!
